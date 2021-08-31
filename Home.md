@@ -1,3 +1,7 @@
 Welcome to the ICP
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wikipedia-logo-v2-en.svg/800px-Wikipedia-logo-v2-en.svg.png)ki!
+1) Installed Git Hub and Web storm
+2) Created a new repository
+3) cloned the repository using Visual studio code and pushed it to github
+4) Pulled requests and merged them
+
