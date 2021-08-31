@@ -6,5 +6,7 @@ Welcome to the ICP
 
 Screenshots: 
 https://github.com/hgr4z/ICP1/blob/main/README.md
+video:
+https://github.com/hgr4z/ICP1/blob/main/README.md
 
 
