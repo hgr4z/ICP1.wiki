@@ -1,0 +1,1 @@
+Created an html page using different tags like <p>,<span> etc as given in the lesson plan.
