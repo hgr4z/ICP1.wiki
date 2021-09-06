@@ -16,4 +16,8 @@ The below screen shot is for CSS task
 
 Have completed the grid using html and css 
 
+# Video Link
+
+https://github.com/hgr4z/ICP1/blob/main/zoom_2.mp4
+
 ![](https://github.com/hgr4z/ICP1/blob/main/Screenshot%20(17).png)
