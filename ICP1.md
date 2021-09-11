@@ -1,1 +1,0 @@
-![](https://github.com/hgr4z/ICP1/blob/main/Screeenshots/800px-Wikipedia-logo-v2-en.svg.png)
